@@ -1,4 +1,7 @@
 
+# Noah Kahan Stick Season 
+
+# Lights - The Listening
 
 # Debnever Arcade
 
@@ -17,5 +20,7 @@
 # Asleep in the Garden of Infernal Stars
 
 # Julia Wolf
+
+# Eden - Dark
 
 
