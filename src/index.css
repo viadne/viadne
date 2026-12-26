@@ -39,6 +39,11 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
+  background-image: url("/sky_background.jpg");
+  background-size: cover;          /* fill the screen, cropping if needed */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;    /* stays put when scrolling */
 }
 
 
